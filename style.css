@@ -1,0 +1,66 @@
+body{
+  background: linear-gradient(to bottom, #ff97ff, #ffffff);
+  height: 100vh;
+  overflow: hidden;
+}
+
+.titulo{
+  font-size: 3rem;
+  font-weight: bold;
+  color: #0800ff;
+  animation: aparecer 2s ease;
+}
+
+.pato-container{
+  margin-top: 50px;
+}
+
+.pato{
+  width: 250px;
+  transition: transform 0.5s;
+  animation: flotar 3s infinite ease-in-out;
+}
+
+.bailar{
+  animation: bailar 0.5s infinite;
+}
+
+@keyframes flotar{
+  0%{
+    transform: translateY(0px);
+  }
+
+  50%{
+    transform: translateY(-20px);
+  }
+
+  100%{
+    transform: translateY(0px);
+  }
+}
+
+@keyframes bailar{
+  0%{
+    transform: rotate(-10deg);
+  }
+
+  50%{
+    transform: rotate(10deg);
+  }
+
+  100%{
+    transform: rotate(-10deg);
+  }
+}
+
+@keyframes aparecer{
+  from{
+    opacity: 0;
+    transform: translateY(-50px);
+  }
+
+  to{
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
